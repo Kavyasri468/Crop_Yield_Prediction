@@ -88,7 +88,13 @@ python app.py
 http://127.0.0.1:5000/
 ```
 
-## 📊 Sample Output
+## 📸 Project Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Crop Yield Prediction Result
+![Prediction Result](screenshots/prediction_result.png)
 
 The application generates a predicted crop yield in tonnes per hectare.
 
