@@ -1,0 +1,25 @@
+{
+    "best_model": "Linear Regression",
+    "results": {
+        "Linear Regression": {
+            "R2 Score": 0.7935,
+            "MAE": 0.3052,
+            "RMSE": 0.3803
+        },
+        "Decision Tree": {
+            "R2 Score": 0.5703,
+            "MAE": 0.4302,
+            "RMSE": 0.5486
+        },
+        "Random Forest": {
+            "R2 Score": 0.7777,
+            "MAE": 0.3184,
+            "RMSE": 0.3945
+        },
+        "KNN": {
+            "R2 Score": 0.707,
+            "MAE": 0.3597,
+            "RMSE": 0.453
+        }
+    }
+}
